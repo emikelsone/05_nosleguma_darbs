@@ -1,6 +1,11 @@
 from storage import load_expenses, save_expenses
-from logic import add_expense, show_expenses, delete_expense
 
+from logic import (
+    add_expense,
+    show_expenses,
+    delete_expense,
+    filter_by_month
+)
 
 expenses = load_expenses()
 
@@ -11,7 +16,8 @@ while True:
     print("1. Add expense")
     print("2. Show expenses")
     print("3. Delete expense")
-    print("4. Exit")
+    print("4. Filter by month")
+    print("5. Exit")
 
     choice = input("Choose option: ")
 
@@ -50,6 +56,15 @@ while True:
             print("Please enter a valid number.")
 
     elif choice == "4":
+        month = input("Enter month (YYYY-MM): ")
+
+        filtered_expenses = filter_by_month(expenses, month)
+
+        show_expenses(filtered_expenses)
+   
+   
+   
+    elif choice == "5":
 
         print("Goodbye!")
         break
