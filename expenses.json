@@ -4,5 +4,11 @@
         "category": "food",
         "date": "2026-05-13",
         "description": "coffee"
+    },
+    {
+        "amount": 12.5,
+        "category": "food",
+        "date": "2026-04-24",
+        "description": "Pievienoju produktu"
     }
 ]
