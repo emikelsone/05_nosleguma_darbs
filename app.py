@@ -1,5 +1,5 @@
 from storage import load_expenses, save_expenses
-from logic import add_expense, show_expenses
+from logic import add_expense, show_expenses, delete_expense
 
 
 expenses = load_expenses()
@@ -10,7 +10,8 @@ while True:
     print("\nExpense Tracker")
     print("1. Add expense")
     print("2. Show expenses")
-    print("3. Exit")
+    print("3. Delete expense")
+    print("4. Exit")
 
     choice = input("Choose option: ")
 
@@ -32,6 +33,23 @@ while True:
         show_expenses(expenses)
 
     elif choice == "3":
+
+        show_expenses(expenses)
+
+        try:
+            index = int(input("Enter expense index to delete: ")) - 1
+
+            if delete_expense(expenses, index):
+                save_expenses(expenses)
+                print("Expense deleted successfully!")
+
+            else:
+                print("Invalid expense index.")
+
+        except ValueError:
+            print("Please enter a valid number.")
+
+    elif choice == "4":
 
         print("Goodbye!")
         break

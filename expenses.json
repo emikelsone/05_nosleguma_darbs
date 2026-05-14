@@ -6,15 +6,15 @@
         "description": "coffee"
     },
     {
-        "amount": 12.5,
-        "category": "food",
-        "date": "2026-04-24",
-        "description": "Pievienoju produktu"
-    },
-    {
         "amount": 2.9,
         "category": "food",
         "date": "3",
         "description": "lunch"
+    },
+    {
+        "amount": 2.22,
+        "category": "food",
+        "date": "2000-11-30",
+        "description": "dinner"
     }
 ]

@@ -26,3 +26,13 @@ def show_expenses(expenses):
             f"{expense['date']} | "
             f"{expense['description']}"
         )
+
+def delete_expense(expenses, index):
+    """Delete expense by index."""
+
+    if 0 <= index < len(expenses):
+        expenses.pop(index)
+        return True
+
+    return False
+
