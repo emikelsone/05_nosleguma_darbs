@@ -10,5 +10,11 @@
         "category": "food",
         "date": "2026-04-24",
         "description": "Pievienoju produktu"
+    },
+    {
+        "amount": 2.9,
+        "category": "food",
+        "date": "3",
+        "description": "lunch"
     }
 ]
