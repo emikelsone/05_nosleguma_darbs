@@ -1,5 +1,6 @@
 
 from storage import load_expenses, save_expenses
+from export import export_to_csv
 
 from logic import (
     add_expense,
@@ -20,7 +21,8 @@ while True:
     print("3. Delete expense")
     print("4. Filter by month")
     print("5. Category summary")
-    print("6. Exit")
+    print("6. Export to CSV")
+    print("7. Exit")
 
     choice = input("Choose option: ")
 
@@ -66,7 +68,6 @@ while True:
         show_expenses(filtered_expenses)
    
    
-   
     elif choice == "5":
 
         summary = category_summary(expenses)
@@ -76,6 +77,11 @@ while True:
             print(f"{category}: {total:.2f} EUR")
 
     elif choice == "6":
+
+        export_to_csv(expenses)
+        print("Expenses exported to expenses.csv")
+
+    elif choice == "7":
 
         print("Goodbye!")
         break
