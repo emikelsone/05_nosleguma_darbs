@@ -28,7 +28,12 @@ while True:
 
     if choice == "1":
 
-        amount = float(input("Enter amount: "))
+        try:
+            amount = float(input("Enter amount: "))
+        except ValueError:
+            print("Please enter a valid number for the amount.")
+            continue
+
         category = input("Enter category: ")
         date = input("Enter date (YYYY-MM-DD): ")
         description = input("Enter description: ")
