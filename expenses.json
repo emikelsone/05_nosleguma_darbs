@@ -16,5 +16,11 @@
         "category": "food",
         "date": "2000-11-30",
         "description": "dinner"
+    },
+    {
+        "amount": 0.99,
+        "category": "coffee",
+        "date": "19.05.2026",
+        "description": "coffee with milk."
     }
 ]

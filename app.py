@@ -1,10 +1,12 @@
+
 from storage import load_expenses, save_expenses
 
 from logic import (
     add_expense,
     show_expenses,
     delete_expense,
-    filter_by_month
+    filter_by_month,
+    category_summary
 )
 
 expenses = load_expenses()
@@ -17,7 +19,8 @@ while True:
     print("2. Show expenses")
     print("3. Delete expense")
     print("4. Filter by month")
-    print("5. Exit")
+    print("5. Category summary")
+    print("6. Exit")
 
     choice = input("Choose option: ")
 
@@ -65,6 +68,14 @@ while True:
    
    
     elif choice == "5":
+
+        summary = category_summary(expenses)
+
+        print("\nCategory Summary:")
+        for category, total in summary.items():
+            print(f"{category}: {total:.2f} EUR")
+
+    elif choice == "6":
 
         print("Goodbye!")
         break

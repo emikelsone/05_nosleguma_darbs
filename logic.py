@@ -47,3 +47,21 @@ def filter_by_month(expenses, month):
             filtered.append(expense)
 
     return filtered
+
+def category_summary(expenses):
+    """Calculate total expenses by category."""
+
+    summary = {}
+
+    for expense in expenses:
+
+        category = expense["category"]
+        amount = expense["amount"]
+
+        if category in summary:
+            summary[category] += amount
+
+        else:
+            summary[category] = amount
+
+    return summary
